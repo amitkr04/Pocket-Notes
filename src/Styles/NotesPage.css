@@ -1,0 +1,30 @@
+.notes-page {
+  height: 100%;
+  width: 75%;
+  background-color: #dae5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding-left: 16px;
+  padding-right: 16px;
+  box-sizing: border-box;
+}
+
+/* for mobile view */
+@media (max-width: 768px) {
+  .notes-page {
+    height: 100%;
+    width: 100%;
+    background-color: #dae5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding-left: 16px;
+    padding-right: 16px;
+    box-sizing: border-box;
+  }
+}
